@@ -4,7 +4,7 @@ const irelandSmithwicks = [
         name: "Smithwick's",
         type: 'Pint',
         description: '06/05',
-        year: '',
+        year: '2006',
         brewery: "Smithwick's",
         country: 'Ireland',
         image: 'glasses/img/Ireland/Smithwicks/Smithwicks_Pint.webp',

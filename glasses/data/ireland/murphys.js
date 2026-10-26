@@ -3,7 +3,7 @@ const irelandMurphys = [
         name: "Murphy's Irish Red Beer",
         type: 'Glass 500ml',
         description: '06/05',
-        year: '',
+        year: '2006',
         brewery: "Murphy's",
         country: 'Ireland',
         image: 'glasses/img/Ireland/Murphys/Murphys_500.webp',
