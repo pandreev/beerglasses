@@ -251,16 +251,21 @@ function showGlassModal(glass) {
     };
 }
 
-function closeGlassModal() {
-    if (!modalOpen) return;
+function hideGlassModal() {
     modalOpen = false;
     document.getElementById('glass-modal').style.display = 'none';
+    // Clear the image so the previous glass isn't shown while the next one loads
+    document.getElementById('modal-image').removeAttribute('src');
+    const extra = document.getElementById('modal-extra-image');
+    if (extra) extra.remove();
+}
+
+function closeGlassModal() {
+    if (!modalOpen) return;
+    hideGlassModal();
     history.back();
 }
 
 window.addEventListener('popstate', () => {
-    if (modalOpen) {
-        modalOpen = false;
-        document.getElementById('glass-modal').style.display = 'none';
-    }
+    if (modalOpen) hideGlassModal();
 });
