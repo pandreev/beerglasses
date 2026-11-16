@@ -42,7 +42,7 @@ const germanyFranziskaner = [
         name: 'Franziskaner Weißbier',
         type: 'Glas 500ml',
         description: '',
-        year: '',
+        year: '2014',
         brewery: 'Franziskaner',
         country: 'Germany',
         image: 'glasses/img/Germany/Franziskaner/Franziskaner_500ml_2.webp',

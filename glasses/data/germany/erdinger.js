@@ -14,8 +14,8 @@ const germanyErdinger = [
     {
         name: 'Erdinger Weißbier',
         type: 'Glas 0,3l',
-        description: 'SAHM CE M 16 0113',
-        year: '',
+        description: 'SAHM CE M16 0113',
+        year: '2016',
         brewery: 'Erdinger',
         country: 'Germany',
         image: 'glasses/img/Germany/Erdinger/Erdinger_Weiss_300ml.webp',

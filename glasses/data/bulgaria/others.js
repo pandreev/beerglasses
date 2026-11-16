@@ -3,7 +3,7 @@ const bulgariaOthers = [
         name: 'Gaida Premium',
         type: 'Glass 500ml',
         description: '',
-        year: '',
+        year: '2024',
         brewery: 'Gaida',
         country: 'Bulgaria',
         image: 'glasses/img/Bulgaria/Gaida/Gaida_500ml.webp',
