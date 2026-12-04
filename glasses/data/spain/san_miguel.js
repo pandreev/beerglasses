@@ -14,6 +14,18 @@ const spainSanMiguel = [
     {
         name: 'San Miguel Premium',
         type: 'Copa 300ml',
+        description: '1516 cerveza según la ley de pureza de 1516',
+        year: '',
+        brewery: 'San Miguel',
+        country: 'Spain',
+        image: 'glasses/img/Spain/San_Miguel/San_Miguel_Premium_Ley.webp',
+        thumbnail: 'glasses/img/Spain/San_Miguel/thumbnail/San_Miguel_Premium_Ley.webp',
+        box: 'P009',
+        price: '1.00'
+    },
+    {
+        name: 'San Miguel Premium',
+        type: 'Copa 300ml',
         description: '1516',
         year: '',
         brewery: 'San Miguel',
@@ -267,5 +279,18 @@ const spainSanMiguel = [
         thumbnail: 'glasses/img/Spain/San_Miguel/thumbnail/San_Miguel_Jarra_500.webp',
         box: 'P008',
         price: '0.50'
+    },
+    {
+        name: 'San Miguel Cerveza Premium Especial',
+        type: 'Pint',
+        description: 'CE M25 0866 Crisal',
+        year: '2025',
+        brewery: 'San Miguel',
+        country: 'Spain',
+        image: 'glasses/img/Spain/San_Miguel/San_Miguel_Pint_M25.webp',
+        thumbnail: 'glasses/img/Spain/San_Miguel/thumbnail/San_Miguel_Pint_M25.webp',
+        extraImage: 'glasses/img/Spain/San_Miguel/thumbnail/San_Miguel_Pint_M25.webp',
+        box: 'P009',
+        price: '1.00'
     },
 ];

@@ -49,4 +49,16 @@ const englandOthers = [
         box: 'P008',
         price: '2.00'
     },
+    {
+        name: "Greene King IPA",
+        type: 'Pint',
+        description: '2043',
+        year: '',
+        brewery: "Greene King",
+        country: 'England',
+        image: 'glasses/img/England/GreeneKing/Greene_King_IPA_Pint.webp',
+        thumbnail: 'glasses/img/England/GreeneKing/thumbnail/Greene_King_IPA_Pint.webp',
+        box: 'P009',
+        price: '1.00'
+    },
 ];

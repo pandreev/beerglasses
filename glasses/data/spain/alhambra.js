@@ -121,6 +121,18 @@ const spainAlhambra = [
         price: '1.00'
     },
     {
+        name: 'Cerveza Tipo Pilzen',
+        type: 'Jarra 0,4l',
+        description: 'La Alhambra S.A. Fabrica de Cerveza, Granada',
+        year: '',
+        brewery: 'Alhambra',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Alhambra/Tipo_Pilzen_04l.webp',
+        thumbnail: 'glasses/img/Spain/Alhambra/thumbnail/Tipo_Pilzen_04l.webp',
+        box: 'P009',
+        price: '1.00'
+    },
+    {
         name: 'Cervezas Alhambra',
         type: 'Vaso 200ml',
         description: '',

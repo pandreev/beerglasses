@@ -51,7 +51,7 @@ const spainDamm = [
     {
         name: 'Voll Damm Doble Malta',
         type: '0,5l',
-        description: 'Oktoberfest Ritzenhoff',
+        description: 'Oktoberfest Ritzenhoff Cristal',
         year: '',
         brewery: 'Damm',
         country: 'Spain',
@@ -59,6 +59,54 @@ const spainDamm = [
         thumbnail: 'glasses/img/Spain/Damm/thumbnail/Voll_Damm_Doble_Malta_Oktoberfest.webp',
         box: 'P007',
         price: '1.00'
+    },
+    {
+        name: 'Voll Damm Doble Malta',
+        type: '0,5l',
+        description: 'The Genuine Ritzenhoff Cristal',
+        year: '',
+        brewery: 'Damm',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Damm/Voll_Damm_Doble_Malta_The_Genuine.webp',
+        thumbnail: 'glasses/img/Spain/Damm/thumbnail/Voll_Damm_Doble_Malta_The_Genuine.webp',
+        box: 'P009',
+        price: '3.00'
+    },
+    {
+        name: 'Voll Damm Cerveza Extra',
+        type: '0,5l',
+        description: 'Daniel Torres Ritzenhoff Cristal',
+        year: '',
+        brewery: 'Damm',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Damm/Voll_Damm_Cerveza_Extra_Daniel_Torres.webp',
+        thumbnail: 'glasses/img/Spain/Damm/thumbnail/Voll_Damm_Cerveza_Extra_Daniel_Torres.webp',
+        box: 'P009',
+        price: '3.00'
+    },
+    {
+        name: 'Voll Damm Extra',
+        type: '0,5l',
+        description: 'Ximena Maier Ritzenhoff Cristal',
+        year: '',
+        brewery: 'Damm',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Damm/Voll_Damm_Extra_Ximena_Maier.webp',
+        thumbnail: 'glasses/img/Spain/Damm/thumbnail/Voll_Damm_Extra_Ximena_Maier.webp',
+        box: 'P009',
+        price: '3.00'
+    },
+    {
+        name: 'Voll Damm',
+        type: '0,5l',
+        description: 'Claret Serrahima Ritzenhoff Cristal',
+        year: '',
+        brewery: 'Damm',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Damm/Voll_Damm_Claret_Serrahima.webp',
+        thumbnail: 'glasses/img/Spain/Damm/thumbnail/Voll_Damm_Claret_Serrahima.webp',
+        box: 'P009',
+        price: '3.00'
     },
     {
         name: 'Estrella Damm Girona',

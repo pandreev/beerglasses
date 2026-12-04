@@ -77,4 +77,17 @@ const portugalSagres = [
         box: 'P008',
         price: '1.00'
     },
+    {
+        name: 'Sagres',
+        type: 'Mug 0,4l',
+        description: 'CE M17 0113 SaHm',
+        year: '2017',
+        brewery: 'Sagres',
+        country: 'Portugal',
+        image: 'glasses/img/Portugal/Sagres/Sagres_04l_M17.webp',
+        thumbnail: 'glasses/img/Portugal/Sagres/thumbnail/Sagres_04l_M17.webp',
+        extraImage: 'glasses/img/Portugal/Sagres/extra/Sagres_04l_M17.webp',
+        box: 'P009',
+        price: '1.00'
+    },
 ];

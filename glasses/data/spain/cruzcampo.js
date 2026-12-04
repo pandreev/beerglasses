@@ -84,6 +84,18 @@ const spainCruzcampo = [
         price: '1.00'
     },
     {
+        name: 'Cruzcampo',
+        type: '200ml',
+        description: '',
+        year: '',
+        brewery: 'Cruzcampo',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Cruzcampo/Cruzcampo_200ml_3.webp',
+        thumbnail: 'glasses/img/Spain/Cruzcampo/thumbnail/Cruzcampo_200ml_3.webp',
+        box: 'P009',
+        price: '1.00'
+    },
+    {
         name: 'Cruzcampo Gran Reserva',
         type: 'Copa',
         description: '',

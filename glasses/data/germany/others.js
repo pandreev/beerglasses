@@ -446,4 +446,40 @@ const germanyOthers = [
         box: '011',
         price: '0.50'
     },
+    {
+        name: 'Fürstenberg',
+        type: 'Mug 0,3l',
+        description: '',
+        year: '',
+        brewery: 'Fürstenberg',
+        country: 'Germany',
+        image: 'glasses/img/Germany/Fuerstenberg/Fuerstenberg_03l.webp',
+        thumbnail: 'glasses/img/Germany/Fuerstenberg/thumbnail/Fuerstenberg_03l.webp',
+        box: 'P009',
+        price: '1.00'
+    },
+    {
+        name: 'Schultheiss Pilsner',
+        type: 'Mug 0,4l',
+        description: '',
+        year: '',
+        brewery: 'Schultheiss',
+        country: 'Germany',
+        image: 'glasses/img/Germany/Schultheiss/Schultheiss_04l.webp',
+        thumbnail: 'glasses/img/Germany/Schultheiss/thumbnail/Schultheiss_04l.webp',
+        box: 'P009',
+        price: '1.00'
+    },
+    {
+        name: 'das Altenmünster Brauer Bier',
+        type: '0,25l',
+        description: 'Rastal',
+        year: '',
+        brewery: 'Altenmünster Brauer Bier',
+        country: 'Germany',
+        image: 'glasses/img/Germany/Altenmuenster/Altenmuenster_025l.webp',
+        thumbnail: 'glasses/img/Germany/Altenmuenster/thumbnail/Altenmuenster_025l.webp',
+        box: 'P009',
+        price: '1.00'
+    },
 ];

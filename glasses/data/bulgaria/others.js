@@ -36,4 +36,41 @@ const bulgariaOthers = [
         box: 'P004',
         price: '1.00'
     },
+    {
+        name: 'Hopscotch Craft Beer',
+        type: '0,3l',
+        description: 'Хопскоч',
+        year: '',
+        brewery: 'Hopscotch',
+        country: 'Bulgaria',
+        image: 'glasses/img/Bulgaria/Hopscotch/Hopscotch_03l.webp',
+        thumbnail: 'glasses/img/Bulgaria/Hopscotch/thumbnail/Hopscotch_03l.webp',
+        box: 'P009',
+        price: '5.00'
+    },
+    {
+        name: 'Meltum',
+        type: '0,3l / 0,5l',
+        description: 'CE M22 0113 Мелтум Крафт Пивоварна 2019 Ловеч',
+        year: '2022',
+        brewery: 'Meltum',
+        country: 'Bulgaria',
+        image: 'glasses/img/Bulgaria/Meltum/Meltum_05l.webp',
+        thumbnail: 'glasses/img/Bulgaria/Meltum/thumbnail/Meltum_05l.webp',
+        extraImage: 'glasses/img/Bulgaria/Meltum/extra/Meltum_05l.webp',
+        box: 'P009',
+        price: '9.00'
+    },
+    {
+        name: 'Meltum Mr. Hops',
+        type: '0,3l',
+        description: 'Г-н Хопс Meltum Craft Brewery Lovech',
+        year: '',
+        brewery: 'Meltum',
+        country: 'Bulgaria',
+        image: 'glasses/img/Bulgaria/Meltum/Meltum_03l.webp',
+        thumbnail: 'glasses/img/Bulgaria/Meltum/thumbnail/Meltum_35l.webp',
+        box: 'P009',
+        price: '9.00'
+    },
 ];

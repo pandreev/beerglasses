@@ -38,8 +38,11 @@ const breweries = {
     "Ariana": "breweries/img/Bulgaria/Ariana.webp",
     "Bolyarka": "breweries/img/Bulgaria/Bolyarka.webp",
     "Gaida": "breweries/img/Bulgaria/Gaida.webp",
+    "Hills Brewery": "breweries/img/Bulgaria/Hills_Brewery.webp",
+    "Hopscotch": "breweries/img/Bulgaria/Hopscotch.webp",
     "Kamenitza": "breweries/img/Bulgaria/Kamenitza.webp",
     "Shumensko": "breweries/img/Bulgaria/Shumensko.webp",
+    "Meltum": "breweries/img/Bulgaria/Meltum.webp",
     "Stolichno": "breweries/img/Bulgaria/Stolichno.webp",
     "Zagorka": "breweries/img/Bulgaria/Zagorka.webp",
     // endregion
@@ -59,7 +62,9 @@ const breweries = {
     "Bass Brewery": "breweries/img/England/BassBrewery.webp",
     "Carling": "breweries/img/England/Carling.webp",
     "Cobra Beer": "breweries/img/England/Cobra.webp",
+    "Greene King": "breweries/img/England/Greene_King.webp",
     "John Smith's": "breweries/img/England/John_Smiths.webp",
+    "Madri": "breweries/img/England/Madri.webp",
     "Newcastle Brown Ale": "breweries/img/England/Newcastle_Brown_Ale.webp",
     // endregion
     // region France
@@ -75,6 +80,7 @@ const breweries = {
     // endregion
     // region Germany
     "Alpirsbacher": "breweries/img/Germany/Alpirsbacher.webp",
+    "Altenmünster Brauer Bier": "breweries/img/Germany/Altenmünster_Brauer_Bier.webp",
     "Ayinger": "breweries/img/Germany/Ayinger.webp",
     "Beck's": "breweries/img/Germany/Becks.webp",
     "Benediktiner": "breweries/img/Germany/Benediktiner.webp",
@@ -92,6 +98,7 @@ const breweries = {
     "Hofbräuhaus": "breweries/img/Germany/Hofbrauhaus.webp",
     "Hacker-Pschorr": "breweries/img/Germany/Hacker_Pschorr.webp",
     "Feldschlösschen": "breweries/img/Germany/Feldschloesschen.webp",
+    "Fürstenberg": "breweries/img/Germany/Fuerstenberg.webp",
     "Franziskaner": "breweries/img/Germany/Franziskaner.webp",
     "Garde Kölsch": "breweries/img/Germany/Garde_Koelsch.webp",
     "Gereons Kölsch": "breweries/img/Germany/Gereons_Koelsch.webp",
@@ -109,6 +116,7 @@ const breweries = {
     "Reissdorf Kölsch": "breweries/img/Germany/Reissdorf_Kolsch.webp",
     "Schneider Weisse": "breweries/img/Germany/Schneider_Weisse.webp",
     "Schlappeseppel": "breweries/img/Germany/Schlappeseppel.webp",
+    "Schultheiss": "breweries/img/Germany/Schultheiss.webp",
     "Schöfferhofer": "breweries/img/Germany/Schoefferhofer.webp",
     "Thurn und Taxis": "breweries/img/Germany/Thurn_und_Taxis.webp",
     "Veltins": "breweries/img/Germany/Veltins.webp",
@@ -134,6 +142,7 @@ const breweries = {
     // region Italy
     "Ichnusa": "breweries/img/Italy/Ichnusa.webp",
     "Nastro Azzurro": "breweries/img/Italy/Nastro_Azzurro.webp",
+    "Peroni": "breweries/img/Italy/Peroni.webp",
     // endregion
     // region Lithuania
     "Švyturys": "breweries/img/Lithuania/Svyturys.webp",

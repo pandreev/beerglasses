@@ -48,6 +48,18 @@ const spainOthers = [
         price: '1.00'
     },
     {
+        name: 'La Sagra la de Toledo',
+        type: 'Vaso 300ml',
+        description: 'Cerveza La Sagra la de Toledo',
+        year: '2026',
+        brewery: 'La Sagra',
+        country: 'Spain',
+        image: 'glasses/img/Spain/LaSagra/La_Sagra_Toledo_300ml.webp',
+        thumbnail: 'glasses/img/Spain/LaSagra/thumbnail/La_Sagra_Toledo_300ml.webp',
+        box: 'P009',
+        price: '0.00'
+    },
+    {
         name: 'Legado de Yuste',
         type: 'Copa 0.25L',
         description: 'Cerveza de Abadía',
