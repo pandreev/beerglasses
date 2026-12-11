@@ -13,6 +13,17 @@ function createBackButton(labelKey, onClick) {
     return backBtn;
 }
 
+const PLACEHOLDER_IMAGE = 'Dummy.webp';
+
+// Falls back to the placeholder when the image path is empty or the file fails to load.
+function setImageWithFallback(img, src) {
+    img.onerror = () => {
+        img.onerror = null;
+        img.src = PLACEHOLDER_IMAGE;
+    };
+    img.src = src || PLACEHOLDER_IMAGE;
+}
+
 function createGlassCard(glass, { showBreweryCountry = false, showDescription = false, clickable = true } = {}) {
     const card = document.createElement('div');
     card.className = 'glass-card';
@@ -25,7 +36,7 @@ function createGlassCard(glass, { showBreweryCountry = false, showDescription = 
     const topBadge = glass.top ? `<img src="top.webp" class="top-badge" alt="Top rated">` : '';
     card.innerHTML = `
         <div class="glass-thumb">
-            <img src="${glass.thumbnail}" alt="${glass.name}">
+            <img alt="${glass.name}">
             ${topBadge}
         </div>
         <div class="glass-name">${glass.name}</div>
@@ -33,6 +44,7 @@ function createGlassCard(glass, { showBreweryCountry = false, showDescription = 
         ${descriptionLine}
         ${breweryCountryLine}
     `;
+    setImageWithFallback(card.querySelector('.glass-thumb img'), glass.thumbnail);
     if (clickable) {
         card.classList.add('clickable');
         card.onclick = () => showGlassModal(glass);
@@ -209,7 +221,7 @@ function showGlassModal(glass) {
     const modalImages = document.getElementById('modal-images');
 
     // Set main image
-    modalImage.src = glass.image;
+    setImageWithFallback(modalImage, glass.image);
     modalImage.alt = glass.name;
     modalImage.className = 'modal-main-image';
 
@@ -222,7 +234,7 @@ function showGlassModal(glass) {
         const extraImg = document.createElement('img');
         extraImg.id = 'modal-extra-image';
         extraImg.className = 'modal-extra-image';
-        extraImg.src = glass.extraImage;
+        setImageWithFallback(extraImg, glass.extraImage);
         extraImg.alt = glass.name + ' extra';
         modalImages.appendChild(extraImg);
     }
