@@ -183,6 +183,7 @@ const breweries = {
     "Damm": "breweries/img/Spain/Damm.webp",
     "Dorada": "breweries/img/Spain/Dorada.webp",
     "Estrella Galicia": "breweries/img/Spain/Estrella_Galicia.webp",
+    "Eukel": "breweries/img/Spain/Eukel.webp",
     "Cervesa Guineu": "breweries/img/Spain/Cervesa_Guineu.webp",
     "Cerveses La Pirata": "breweries/img/Spain/Cerveses_La_Pirata.webp",
     "Cruzcampo": "breweries/img/Spain/Cruzcampo.webp",

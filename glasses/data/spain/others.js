@@ -219,4 +219,28 @@ const spainOthers = [
         box: 'P007',
         price: '0.00'
     },
+    {
+        name: 'Eukel',
+        type: 'Copa 330ml',
+        description: '',
+        year: '',
+        brewery: 'Eukel',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Eukel/Eukel_330ml.webp',
+        thumbnail: 'glasses/img/Spain/Eukel/thumbnail/Eukel_330ml.webp',
+        box: 'P009',
+        price: '5.00'
+    },
+    {
+        name: 'Eukel',
+        type: 'Copa 330ml',
+        description: '',
+        year: '',
+        brewery: 'Eukel',
+        country: 'Spain',
+        image: 'glasses/img/Spain/Eukel/Eukel_330ml_2.webp',
+        thumbnail: 'glasses/img/Spain/Eukel/thumbnail/Eukel_330ml_2.webp',
+        box: 'P009',
+        price: '5.00'
+    },
 ];
