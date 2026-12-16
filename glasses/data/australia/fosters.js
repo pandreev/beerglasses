@@ -35,6 +35,7 @@ const australiaFosters = [
         image: 'glasses/img/Australia/Fosters/Fosters_Pint_M16.webp',
         thumbnail: 'glasses/img/Australia/Fosters/thumbnail/Fosters_Pint_M16.webp',
         extraImage: 'glasses/img/Australia/Fosters/extra/Fosters_Pint_M16.webp',
+        extraImage2: 'glasses/img/Australia/Fosters/extra/Fosters_Pint_M16_2.webp',
         box: 'P009',
         price: '2.00'
     }

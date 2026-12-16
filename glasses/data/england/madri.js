@@ -9,7 +9,7 @@ const englandMadri = [
         image: 'glasses/img/England/Madri/Madri_M22_Half_Pint.webp',
         thumbnail: 'glasses/img/England/Madri/thumbnail/Madri_M22_Half_Pint.webp',
         extraImage: 'glasses/img/England/Madri/extra/Madri_M22_Half_Pint.webp',
-        extraImage2: 'glasses/img/England/Madri/extra/Madri_M22_Half_Pint.webp',
+        extraImage2: 'glasses/img/England/Madri/extra/Madri_M22_Half_Pint_2.webp',
         box: 'P009',
         price: '2.00'
     }

@@ -225,18 +225,24 @@ function showGlassModal(glass) {
     modalImage.alt = glass.name;
     modalImage.className = 'modal-main-image';
 
-    // Remove any previous extra image
-    const oldExtra = document.getElementById('modal-extra-image');
+    // Remove any previous extra images
+    const oldExtra = document.getElementById('modal-extra-images');
     if (oldExtra) oldExtra.remove();
 
-    // Add extra image if present
-    if (glass.extraImage) {
-        const extraImg = document.createElement('img');
-        extraImg.id = 'modal-extra-image';
-        extraImg.className = 'modal-extra-image';
-        setImageWithFallback(extraImg, glass.extraImage);
-        extraImg.alt = glass.name + ' extra';
-        modalImages.appendChild(extraImg);
+    // Add extra images if present (extraImage2 is stacked below extraImage)
+    const extraSources = [glass.extraImage, glass.extraImage2].filter(Boolean);
+    if (extraSources.length) {
+        const extraColumn = document.createElement('div');
+        extraColumn.id = 'modal-extra-images';
+        extraColumn.className = 'modal-extra-images';
+        extraSources.forEach((src, i) => {
+            const extraImg = document.createElement('img');
+            extraImg.className = 'modal-extra-image';
+            setImageWithFallback(extraImg, src);
+            extraImg.alt = `${glass.name} extra${i ? ' ' + (i + 1) : ''}`;
+            extraColumn.appendChild(extraImg);
+        });
+        modalImages.appendChild(extraColumn);
     }
 
     // Log the box property if present
@@ -268,7 +274,7 @@ function hideGlassModal() {
     document.getElementById('glass-modal').style.display = 'none';
     // Clear the image so the previous glass isn't shown while the next one loads
     document.getElementById('modal-image').removeAttribute('src');
-    const extra = document.getElementById('modal-extra-image');
+    const extra = document.getElementById('modal-extra-images');
     if (extra) extra.remove();
 }
 

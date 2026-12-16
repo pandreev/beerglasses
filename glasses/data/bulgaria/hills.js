@@ -41,7 +41,7 @@ const bulgariaHills = [
     {
         name: "Hills Brewery",
         type: '0,3l',
-        description: 'CE M25 0113 C01 SaHm',
+        description: 'CE M26 0113 C01 SaHm',
         year: '2025',
         brewery: "Hills Brewery",
         country: 'Bulgaria',

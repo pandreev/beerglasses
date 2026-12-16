@@ -46,8 +46,8 @@ const spainEstrellaGalicia = [
         country: 'Spain',
         image: 'glasses/img/Spain/Estrella_Galicia/1906_Reserva_30cl_V2.webp',
         thumbnail: 'glasses/img/Spain/Estrella_Galicia/thumbnail/1906_Reserva_30cl_V2.webp',
-        extraImage: 'glasses/img/Spain/Estrella_Galicia/thumbnail/1906_Reserva_30cl_V2.webp',
-        extraImage2: 'glasses/img/Spain/Estrella_Galicia/thumbnail/1906_Reserva_30cl_V2_2.webp',
+        extraImage: 'glasses/img/Spain/Estrella_Galicia/extra/1906_Reserva_30cl_V2.webp',
+        extraImage2: 'glasses/img/Spain/Estrella_Galicia/extra/1906_Reserva_30cl_V2_2.webp',
         box: '004',
         price: '1.00'
     },
