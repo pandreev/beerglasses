@@ -7,7 +7,7 @@ const uruguayCabesasBier = [
         brewery: "Cabesas Bier",
         country: 'Uruguay',
         image: 'glasses/img/Uruguay/CabesasBier/CabesasBier_250ml.webp',
-        thumbnail: 'glasses/img/Uruguay/CabesasBier/thumbnail/Polar_200ml.webp',
+        thumbnail: 'glasses/img/Uruguay/CabesasBier/thumbnail/CabesasBier_250ml.webp',
         box: 'P007',
         price: '6.00'
     },

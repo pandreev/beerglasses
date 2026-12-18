@@ -80,7 +80,7 @@ const breweries = {
     // endregion
     // region Germany
     "Alpirsbacher": "breweries/img/Germany/Alpirsbacher.webp",
-    "Altenmünster Brauer Bier": "breweries/img/Germany/Altenmünster_Brauer_Bier.webp",
+    "Altenmünster Brauer Bier": "breweries/img/Germany/Altenmuenster_Brauer_Bier.webp",
     "Ayinger": "breweries/img/Germany/Ayinger.webp",
     "Beck's": "breweries/img/Germany/Becks.webp",
     "Benediktiner": "breweries/img/Germany/Benediktiner.webp",

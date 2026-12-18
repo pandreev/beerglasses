@@ -6,9 +6,9 @@ const italyPeroni = [
         year: '2010',
         brewery: "Peroni",
         country: 'Italy',
-        image: 'glasses/img/Italy/Ichnusa/Peroni_Pint_M10.webp',
-        thumbnail: 'glasses/img/Italy/Ichnusa/thumbnail/Peroni_Pint_M10.webp',
-        extraImage: 'glasses/img/Italy/Ichnusa/extra/Peroni_Pint_M10.webp',
+        image: 'glasses/img/Italy/Peroni/Peroni_Pint_M10.webp',
+        thumbnail: 'glasses/img/Italy/Peroni/thumbnail/Peroni_Pint_M10.webp',
+        extraImage: 'glasses/img/Italy/Peroni/extra/Peroni_Pint_M10.webp',
         box: 'P009',
         price: '2.00'
     },

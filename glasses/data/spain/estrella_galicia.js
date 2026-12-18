@@ -303,7 +303,6 @@ const spainEstrellaGalicia = [
         country: 'Spain',
         image: 'glasses/img/Spain/Estrella_Galicia/Estrella_Galicia_00_30cl.webp',
         thumbnail: 'glasses/img/Spain/Estrella_Galicia/thumbnail/Estrella_Galicia_00_30cl.webp',
-        extraImage: 'glasses/img/Spain/Estrella_Galicia/extra/Estrella_Galicia_00_30cl.webp',
         box: 'P006',
         price: '2.00'
     },

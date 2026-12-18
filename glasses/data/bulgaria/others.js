@@ -69,7 +69,7 @@ const bulgariaOthers = [
         brewery: 'Meltum',
         country: 'Bulgaria',
         image: 'glasses/img/Bulgaria/Meltum/Meltum_03l.webp',
-        thumbnail: 'glasses/img/Bulgaria/Meltum/thumbnail/Meltum_35l.webp',
+        thumbnail: 'glasses/img/Bulgaria/Meltum/thumbnail/Meltum_03l.webp',
         box: 'P009',
         price: '9.00'
     },
